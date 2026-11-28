@@ -1,0 +1,73 @@
+/*General page styling*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fa;
+    margin: 30px;
+}
+
+/*heading styling*/
+h2 {
+    color: #205375;
+}
+/*form styling*/
+form {
+    background-color: white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 8px;
+}
+
+/*input styling*/
+input {
+    padding: 8px;
+    margin-top: 5px;
+    width: 90%;
+}
+
+/*button styling*/
+button {
+    background-color: #3282b8;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+/*button hover effect*/
+button:hover {
+    background-color: #164863;
+}
+
+/*result styling*/
+#result {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/*Grade table styling*/
+table {
+    border-collapse: collapse;
+    width: 350px;
+    margin-top: 15px;
+    background-color: white;
+}
+
+/*table borders and padding*/
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+/*table header*/
+th {
+    background-color: #205375;
+    color: white;
+}
+
+/*table row hover*/
+tr:hover {
+    background-color: #e4f0f7;
+}

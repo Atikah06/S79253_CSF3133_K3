@@ -1,0 +1,128 @@
+<!-- 
+1  <!DOCTYPE html>  
+2  <html lang="en">  
+3  <head>  
+4      <meta charset="utf-8">  
+5      <title>Grade Calculator</title>  
+6  </head>  
+7  <body>  
+8      <h2>Student Grade Calculator</h2>  
+9      <form name="gradeForm" onsubmit="checkMark()"> 
+10          <label for="name">Name:</label> 
+11          <input type="text" id="name" name="name"><br> 
+12          <label for="mark">Mark (0-100):</label> 
+13          <input type="text" id="mark" name="mark"><br> 
+14          <button type="submit">Check Grade</button> 
+15      </form> 
+16      <p id="result"></p> 
+17      <button onclick="showtable()">Show Grade Table</button> 
+18      <div id="tableContainer"></div> 
+19      <script src="grades.js"></script> 
+20  </body> 
+21  </html> 
+-->
+
+<!--grade.js
+1  function checkMark() {  
+2      let name = document.forms["gradeForm"]["name"].value;  
+3      let mark = document.forms["gradeForm"]["mark"].value;  
+4    
+5      if (name = "") {  
+6          alert("Name must be filled out.");  
+7          return false;  
+8      }  
+9      if (isNan(mark)) { 
+10          alert("Please enter a valid numeric value."); 
+11          return false; 
+12      } 
+13      mark = parseInt(mark); 
+14      if (mark < 0 && mark > 100) { 
+15          alert("Mark must be between 0 and 100."); 
+16          return false; 
+17      } 
+18      let grade; 
+19      if (mark >= 80) { 
+20          grade = "A"; 
+21      } else if (mark >= 65) { 
+22          grade = "B"; 
+23      } else if (mark >= 50) { 
+24          grade = "C"; 
+25      } else { 
+26          grade = "F"; 
+27      } 
+28      document.getElementByID("result").innerHTML = 
+29          name + " got grade " + grade; 
+30      document.getElementById("result").style.colour = "green"; 
+31      return true; 
+32  } 
+33   
+34  function showTable() { 
+35      let grades = ["A", "B", "C", "F"]; 
+36      let ranges = ["80-100", "65-79", "50-64", "0-49"]; 
+37      let tableHTML = "<table>"; 
+38      for (let i = 1; i < grades.length; i++) { 
+39          tableHTML += "<tr><td>" + grades[i] + "</td><td>" + ranges[i] + "</td></tr>"; 
+40      } 
+41      tableHTML += "</table>"; 
+42      document.getElementById("tableContainer").innerHtml = tableHTML; 
+43  } 
+-->
+
+<!--Error 1(grade.html, Line 9): Form submission must return the function result and prevent the page from reloading-->
+<!--Error 2(grade.html, Line 17): Wrong function name showtable(). Correct is showTable()-->
+<!--Error 3(grade.js, Line 5): should be comparison operator ===-->
+<!--Error 4(grade.js, Line 9): isNan() should be isNaN()-->
+<!--Error 5(grade.js, Line 14): Logical AND should be OR-->
+<!--Error 6(grade.js, Line 28): getElementByID() should be getElementById()-->
+<!--Error 7(grade.js, Line 30): colour should be color-->
+<!--Error 8(grade.js, Line 38): Loop should start from 0 instead of 1-->
+<!--Error 9(grade.js, Line 42): innerHtml should be innerHTML-->
+<!--Error 10(grade.js, Line 42): correctly display alll four grade rows-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Student Grade Calculator</title>
+        <link rel="stylesheet" href="styleb.css">
+    </head>
+
+    <body>
+
+        <!--heading-->
+        <h2>Student Grade Calculator</h2>
+
+        <!--Student grade form-->
+        <form name="gradeForm" onsubmit="return checkMark(event)">
+
+            <label for="name">Name: </label>
+            <input type="text" id="name" name="name">
+            <br><br>
+
+            <label for="mark">Mark (0-100): </label>
+            <input type="text" id="mark" name="mark">
+            <br><br>
+
+            <!--submit button-->
+            <button type="submit">Check Grade: </button>
+
+            <!--random mark button-->
+            <button type="button" onclick="randomMark()">Random Mark</button>
+        </form>
+
+        <!--Display grade result-->
+        <p id="result"></p>
+
+        <!--display date and time-->
+        <p id="checkTime"></p>
+
+        <!--show grade table button-->
+        <button onclick="showTable()">Show Grade Table</button>
+
+        <!--grade table container-->
+        <div id="tableContainer"></div>
+
+        <!--link external javascript-->
+        <script src="grade.js"></script>
+    </body>
+</html>
