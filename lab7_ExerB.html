@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club</title>
+
+    <!--link external CSS-->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <!--side navigation-->
+    <nav class="side-nav">
+
+        <h3>KampusFit</h3>
+        
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+        
+    </nav>
+
+    <!--main page content-->
+    <main>
+        <!--banner section-->
+        <section class ="banner">
+
+            <img src="Exerb_banner.jpg" alt="Students exercising in the gym">
+
+            <div class="banner-text">
+                <h1>KampusFit Club</h1>
+                <p>Stay Active, Stay Healthy!</p>
+            </div>
+        </section>
+
+        <!--about section-->
+        <section id="about">
+            <h2>About KampusFit</h2>
+            <p>KampusFit Club is dedicated to promoting a healthy lifestyle among students. We provide a supportive environment where you can achieve your fitness goals.</p>
+            <p>We provide various fitness programs and classes to cater to different needs and preferences.</p>
+        </section>
+
+        <!--coach section-->
+        <section id="coach">
+            <h2>Meet Our Coaches</h2>
+
+            <div class="profile-card">
+
+                <img src="coach.jpg" alt="Fitness Coach">
+                <h3>Jay Cole</h3>
+
+                <p class="title">Certified Fitness Coach</p>
+                <p>Jay is a passionate fitness professional with over 10 years of experience in helping individuals reach their health and wellness goals.</p>
+
+                <!--social media links-->
+                <div class="social-links">
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                    <a href="https://www.tiktok.com" target="_blank">Tiktok</a>
+            </div>
+
+                <!--contact button-->
+                <button type="button" onclick="contactCoach()">Contact Coach</button>
+            </div>
+        </section>
+
+        <!--join section-->
+        <section id="join">
+
+            <h2>Join KampusFit Club</h2>
+
+            <div class="form-background">
+                <div class="registration-form">
+
+                    <h3>Membership Registration</h3>
+
+                    <!--progress bar-->
+                    <div class="progress-container">
+                        <div class="progress-bar" id="bar"></div>
+                    </div>
+
+                    <p id="percentage">0%</p>
+                    <p id="message"></p>
+
+                    <!--registration form-->
+                    <form id="registrationForm">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+
+                        <label for="activity">Select Activity:</label>
+                        <select id="activity" name="activity" required>
+                            <option value="">--Select--</option>
+                            <option value="yoga">Yoga</option>
+                            <option value="cardio">Cardio</option>
+                            <option value="strength">Strength Training</option>
+                        </select>
+
+                    </br><br>
+                        <button type="submit">Submit Registration</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!--footer section-->
+        <footer>
+            <p>&copy; 2026 KampusFit Club. All rights reserved.</p>
+        </footer>
+    </main>
+
+    <!--link external JS-->
+    <script src="lab7_ExerB.js"></script>
+</html>

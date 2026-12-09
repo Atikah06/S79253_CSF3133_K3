@@ -1,0 +1,246 @@
+/*general page styling*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/*smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/*side navigation*/
+.side-nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #202c3b;
+    padding-top: 20px;
+    z-index: 10;
+}
+
+.side-nav h3 {
+    color: white;
+    text-align: center;
+}
+
+.side-nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+/* Navigation Hover Effect */
+.side-nav a:hover {
+    background-color: #3282b8;
+}
+
+/* Main Content */
+main {
+    margin-left: 200px;
+    padding: 20px;
+}
+
+/* Banner Section */
+.banner {
+    position: relative;
+    text-align: center;
+}
+
+.banner img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Transparent Banner Text */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 20px;
+    width: 80%;
+}
+
+/* General Section Styling */
+section {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #202c3b;
+}
+
+/* Coach Profile Card */
+.profile-card {
+    background-color: #eef3f7;
+    width: 300px;
+    max-width: 100%;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Round Coach Image */
+.profile-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Coach Title */
+.title {
+    color: #3282b8;
+    font-weight: bold;
+}
+
+/* Social Media Links */
+.social-links a {
+    display: inline-block;
+    margin: 5px;
+    color: #205375;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Button */
+button {
+    background-color: #3282b8;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #205375;
+}
+
+/* Join Form Background Image */
+.form-background {
+    background-image: url("join-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Registration Form */
+.registration-form {
+    background-color: rgba(255, 255, 255, 0.92);
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Form Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+/* Progress Bar Container */
+.progress-container {
+    width: 100%;
+    height: 20px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    transition: width 0.3s;
+}
+
+/* Percentage Text */
+#percentage {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Progress Message */
+#message {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #202c3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    /* Navigation becomes horizontal */
+    .side-nav {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .side-nav a {
+        display: inline-block;
+        padding: 10px;
+    }
+
+    /* Remove left margin */
+    main {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    /* Adjust banner height */
+    .banner img {
+        height: 220px;
+    }
+
+    /* Adjust form padding */
+    .form-background {
+        padding: 10px;
+    }
+
+    .registration-form {
+        padding: 15px;
+    }
+
+}
