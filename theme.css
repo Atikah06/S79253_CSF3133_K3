@@ -1,84 +1,94 @@
-/* Theme variables & overrides */
+/* Brand variables & Bootstrap 5 overrides */
 :root {
-    --bs-primary: #6D28D9;
-    --bs-primary-rgb: 109, 40, 217;
-    --bs-body-font-family: "Poppins", Arial, sans-serif;
-    --tech-accent: #FBBF24;
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-color: #22333B;
+    --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
 }
 
-/* Typography */
+/* Headings font */
 h1, h2, h3, .navbar-brand {
-    font-family: "Space Grotesk", sans-serif;
+    font-family: "Playfair Display", Georgia, serif;
 }
 
-p {
-    line-height: 1.6;
-}
-
-/* Navbar */
-.tech-navbar {
-    background-color: var(--bs-primary);
-}
-
-.navbar-brand {
-    font-size: 1.4rem;
-    text-align: center;
+/* Navbar & active state */
+.resort-navbar {
+    background-color: var(--brand-dark);
 }
 
 .navbar-nav .nav-link.active {
-    color: var(--tech-accent);
+    color: var(--brand-accent);
     font-weight: 600;
 }
 
-/* Header */
-.tech-hero {
-    background-image: linear-gradient(120deg, #1E1B4B, #6D28D9);
+/* Sections */
+.resort-sand {
+    background-color: var(--brand-sand);
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    background-color: var(--brand-accent);
+    margin: 0.45rem auto 0;
+}
+
+#about .section-title::after {
+    margin-left: 0;
+}
+
+/* Hero slides */
+.hero-slide {
+    min-height: 460px;
     background-size: cover;
     background-position: center;
 }
 
-.hero-preview {
-    background-color: rgba(30, 27, 75, 0.72);
+.hero-slide-1 { background-image: linear-gradient(120deg, #0B3C49, #0E7490); }
+.hero-slide-2 { background-image: linear-gradient(120deg, #0E7490, #0B3C49); }
+.hero-slide-3 { background-image: linear-gradient(120deg, #0B3C49, #F2B544); }
+
+.hero-overlay {
+    min-height: 460px;
+    padding: 4rem 0;
 }
 
-/* Product cards */
-.card {
-    margin-bottom: 20px;
-    border-radius: 10px;
+.hero-title, .hero-subtitle {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
-.card:hover {
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+/* Room cards */
+.room-thumb {
+    height: 170px;
+    background-size: cover;
+    background-position: center;
 }
 
-.product-thumb {
-    height: 150px;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-}
+.room-thumb-1 { background-image: linear-gradient(135deg, #98c9d6, #0E7490); }
+.room-thumb-2 { background-image: linear-gradient(135deg, #F2B544, #0E7490); }
+.room-thumb-3 { background-image: linear-gradient(135deg, #a7c5d1, #0B3C49); }
 
-.thumb-mouse { background-image: linear-gradient(135deg, #A78BFA, #6D28D9); }
-.thumb-hub { background-image: linear-gradient(135deg, #FBBF24, #7C3AED); }
-.thumb-stand { background-image: linear-gradient(135deg, #93C5FD, #1E1B4B); }
-
-/* Buttons */
+/* Custom accent button */
 .btn-accent {
-    background-color: var(--tech-accent);
-    border-color: var(--tech-accent);
-    color: #1E1B4B;
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: #1f2933;
     font-weight: 600;
 }
 
 .btn-accent:hover {
-    background-color: #F59E0B;
-    border-color: #F59E0B;
-    color: #1E1B4B;
+    background-color: #dfa131;
+    border-color: #dfa131;
+    color: #1f2933;
 }
 
 /* Footer */
-footer {
-    background-color: #212529;
-    color: #fff;
-    text-align: center;
-    padding: 20px;
+.resort-footer {
+    background-color: var(--brand-dark);
 }
